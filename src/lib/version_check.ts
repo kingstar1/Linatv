@@ -13,8 +13,8 @@ export enum UpdateStatus {
 
 // 远程版本检查URL配置
 const VERSION_CHECK_URLS = [
-  'https://raw.githubusercontent.com/korean032/Linatv/refs/heads/main/VERSION.txt',
-  'https://raw.githubusercontent.com/korean032/Linatv/refs/heads/main/VERSION.txt', // 备用
+  'https://raw.githubusercontent.com/kingstar1/Linatv/refs/heads/main/VERSION.txt',
+  'https://raw.githubusercontent.com/kingstar1/Linatv/refs/heads/main/VERSION.txt', // 备用
 ];
 
 // ========== 缓存机制 ==========

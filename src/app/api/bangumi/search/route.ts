@@ -19,7 +19,7 @@ export async function GET(request: NextRequest) {
 
     const response = await fetch(searchUrl, {
       headers: {
-        'User-Agent': 'korean032/Linatv (https://github.com/korean032/Linatv)',
+        'User-Agent': 'kingstar1/Linatv (https://github.com/kingstar1/Linatv)',
         Accept: 'application/json',
       },
       signal: AbortSignal.timeout(10000), // 10秒超时
