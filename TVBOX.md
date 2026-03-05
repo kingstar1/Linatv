@@ -221,7 +221,7 @@ LunaTV 支持通过 Cloudflare Worker 为视频源 API 提供全球 CDN 加速�
    - 登录 LunaTV 管理后台
    - 进入 **TVBox 安全配置** 页面
    - 找到 **Cloudflare Worker 代理** 区域
-   - 启用代理并配置 Worker 地址（默认：`https://corsapi.smone.workers.dev`）
+   - 启用代理并配置 Worker 地址（默认：`https://corsapi.30zw.com`）
    - 保存配置
 
 2. **自定义部署（可选）**
@@ -234,7 +234,7 @@ LunaTV 支持通过 Cloudflare Worker 为视频源 API 提供全球 CDN 加速�
 **工作原理：**
 
 1. 原始源地址：`https://lovedan.net/api.php/provide/vod`
-2. 启用代理后自动转换为：`https://corsapi.smone.workers.dev/p/lovedan?url=https://lovedan.net/api.php/provide/vod`
+2. 启用代理后自动转换为：`https://corsapi.30zw.com/p/lovedan?url=https://lovedan.net/api.php/provide/vod`
 3. TVBox 调用时添加参数：`...?url=...&ac=list&pg=1`
 4. Worker 自动转发所有参数到真实源：`https://lovedan.net/api.php/provide/vod?ac=list&pg=1`
 
@@ -253,7 +253,7 @@ https://old-proxy.com/?url=https://lovedan.net/api.php/provide/vod
 启用新代理后，系统会自动：
 1. 检测到 `?url=` 参数
 2. 提取真实地址：`https://lovedan.net/api.php/provide/vod`
-3. 替换为新代理：`https://corsapi.smone.workers.dev/p/lovedan?url=https://lovedan.net/api.php/provide/vod`
+3. 替换为新代理：`https://corsapi.30zw.com/p/lovedan?url=https://lovedan.net/api.php/provide/vod`
 
 这样就实现了代理的统一管理和升级。
 

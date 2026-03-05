@@ -11,7 +11,7 @@ import { useEffect, useState } from 'react';
 import { AdminConfig } from '@/lib/admin.types';
 
 // 默认弹幕API配置
-const DEFAULT_DANMU_API_URL = 'https://smonedanmu.vercel.app';
+const DEFAULT_DANMU_API_URL = 'https://danmu.30zw.com';
 const DEFAULT_DANMU_API_TOKEN = 'Linatv';
 
 interface DanmuApiConfigProps {

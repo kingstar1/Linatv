@@ -27,7 +27,7 @@ const TVBoxSecurityConfig = ({ config, refreshConfig }: TVBoxSecurityConfigProps
 
   const [proxySettings, setProxySettings] = useState({
     enabled: false,
-    proxyUrl: 'https://corsapi.smone.workers.dev'
+    proxyUrl: 'https://corsapi.30zw.com'
   });
 
   const [newIP, setNewIP] = useState('');
@@ -58,7 +58,7 @@ const TVBoxSecurityConfig = ({ config, refreshConfig }: TVBoxSecurityConfigProps
     if (config?.TVBoxProxyConfig) {
       setProxySettings({
         enabled: config.TVBoxProxyConfig.enabled ?? false,
-        proxyUrl: config.TVBoxProxyConfig.proxyUrl || 'https://corsapi.smone.workers.dev'
+        proxyUrl: config.TVBoxProxyConfig.proxyUrl || 'https://corsapi.30zw.com'
       });
     }
   }, [config]);
@@ -507,7 +507,7 @@ const TVBoxSecurityConfig = ({ config, refreshConfig }: TVBoxSecurityConfigProps
                   className='w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100'
                 />
                 <p className='text-xs text-gray-500 dark:text-gray-400 mt-1'>
-                  默认地址：https://corsapi.smone.workers.dev（支持自定义部署）
+                  默认地址：https://corsapi.30zw.com（支持自定义部署）
                 </p>
               </div>
 

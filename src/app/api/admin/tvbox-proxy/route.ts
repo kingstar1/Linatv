@@ -65,7 +65,7 @@ export async function POST(request: NextRequest) {
     // 更新TVBox代理配置
     adminConfig.TVBoxProxyConfig = {
       enabled: tvboxProxyConfig.enabled,
-      proxyUrl: tvboxProxyConfig.proxyUrl?.trim() || 'https://corsapi.smone.workers.dev'
+      proxyUrl: tvboxProxyConfig.proxyUrl?.trim() || 'https://corsapi.30zw.com'
     };
 
     // 保存配置到数据库

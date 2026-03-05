@@ -16,7 +16,7 @@ import { getConfig } from '@/lib/config';
 import { fetchDoubanWithVerification } from '@/lib/douban-anti-crawler';
 
 // 默认弹幕API配置
-const DEFAULT_DANMU_API_URL = 'https://smonedanmu.vercel.app';
+const DEFAULT_DANMU_API_URL = 'https://danmu.30zw.com';
 const DEFAULT_DANMU_API_TOKEN = 'Linatv';
 
 interface PlatformUrl {
@@ -894,7 +894,7 @@ async function extractPlatformUrls(
 
 // 从XML API获取弹幕数据（支持多个备用URL）
 async function fetchDanmuFromXMLAPI(videoUrl: string): Promise<DanmuItem[]> {
-  const xmlApiUrls = ['https://fc.lyz05.cn', 'https://danmu.smone.us'];
+  const xmlApiUrls = ['https://fc.lyz05.cn', 'https://danmu.30zw.com'];
 
   // 尝试每个API URL
   for (let i = 0; i < xmlApiUrls.length; i++) {

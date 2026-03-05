@@ -42,13 +42,13 @@ LunaTV 提供两个**完全独立**的代理开关，互不影响：
 2. 进入 **TVBox 安全配置** 页面
 3. 找到 **Cloudflare Worker 代理（TVBox专用）** 区域
 4. 开启代理开关
-5. 配置 Worker 地址（默认：`https://corsapi.smone.workers.dev`）
+5. 配置 Worker 地址（默认：`https://corsapi.30zw.com`）
 6. 点击 **保存配置**
 
 **效果**：
 - TVBox 订阅链接 (`/api/tvbox`) 中的所有源自动使用代理
 - 示例：`https://lovedan.net/api.php/provide/vod`
-  → `https://corsapi.smone.workers.dev/p/lovedan?url=https://lovedan.net/api.php/provide/vod`
+  → `https://corsapi.30zw.com/p/lovedan?url=https://lovedan.net/api.php/provide/vod`
 
 ---
 
@@ -62,7 +62,7 @@ LunaTV 提供两个**完全独立**的代理开关，互不影响：
 2. 进入 **视频源配置** 页面
 3. 找到页面顶部的 **Cloudflare Worker 代理加速** 区域
 4. 开启代理开关
-5. 配置 Worker 地址（默认：`https://corsapi.smone.workers.dev`）
+5. 配置 Worker 地址（默认：`https://corsapi.30zw.com`）
 6. 点击 **保存代理配置**
 
 **效果**：
@@ -98,14 +98,14 @@ Worker 请求真实源站
 **场景 1：普通源**
 ```
 原始：https://lovedan.net/api.php/provide/vod
-代理：https://corsapi.smone.workers.dev/p/lovedan?url=https://lovedan.net/api.php/provide/vod
+代理：https://corsapi.30zw.com/p/lovedan?url=https://lovedan.net/api.php/provide/vod
 ```
 
 **场景 2：已有旧代理的源**
 ```
 原始：https://old-proxy.com/?url=https://lovedan.net/api.php/provide/vod
 提取：https://lovedan.net/api.php/provide/vod
-新代理：https://corsapi.smone.workers.dev/p/lovedan?url=https://lovedan.net/api.php/provide/vod
+新代理：https://corsapi.30zw.com/p/lovedan?url=https://lovedan.net/api.php/provide/vod
 ```
 
 **场景 3：带参数的 API 调用**
@@ -194,7 +194,7 @@ Worker 转发：https://lovedan.net/api.php/provide/vod?ac=list&pg=1
 - **TVBox 代理**：TVBox 直接访问真实源站
 - 不会影响正常使用
 
-### Q5: 默认代理地址 `corsapi.smone.workers.dev` 可以一直用吗？
+### Q5: 默认代理地址 `corsapi.30zw.com` 可以一直用吗？
 
 **A:** 可以，但建议自己部署：
 - 默认地址是公共服务，可能有流量限制

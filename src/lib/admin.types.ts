@@ -116,11 +116,11 @@ export interface AdminConfig {
   };
   TVBoxProxyConfig?: {
     enabled: boolean; // 是否为TVBox启用Cloudflare Worker代理
-    proxyUrl: string; // Cloudflare Worker代理地址（例如：https://corsapi.smone.workers.dev）
+    proxyUrl: string; // Cloudflare Worker代理地址（例如：https://corsapi.30zw.com）
   };
   VideoProxyConfig?: {
     enabled: boolean; // 是否为普通视频源启用Cloudflare Worker代理
-    proxyUrl: string; // Cloudflare Worker代理地址（例如：https://corsapi.smone.workers.dev）
+    proxyUrl: string; // Cloudflare Worker代理地址（例如：https://corsapi.30zw.com）
   };
   TelegramAuthConfig?: {
     enabled: boolean; // 是否启用Telegram登录

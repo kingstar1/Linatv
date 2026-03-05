@@ -65,7 +65,7 @@ export async function POST(request: NextRequest) {
     // 更新普通视频源代理配置
     adminConfig.VideoProxyConfig = {
       enabled: videoProxyConfig.enabled,
-      proxyUrl: videoProxyConfig.proxyUrl?.trim() || 'https://corsapi.smone.workers.dev'
+      proxyUrl: videoProxyConfig.proxyUrl?.trim() || 'https://corsapi.30zw.com'
     };
 
     // 保存配置到数据库

@@ -3366,7 +3366,7 @@ const VideoSourceConfig = ({
   // 🔑 普通视频源代理配置
   const [videoProxySettings, setVideoProxySettings] = useState({
     enabled: false,
-    proxyUrl: 'https://corsapi.smone.workers.dev',
+    proxyUrl: 'https://corsapi.30zw.com',
   });
 
   // 代理状态检测
@@ -3467,7 +3467,7 @@ const VideoSourceConfig = ({
         enabled: config.VideoProxyConfig.enabled ?? false,
         proxyUrl:
           config.VideoProxyConfig.proxyUrl ||
-          'https://corsapi.smone.workers.dev',
+          'https://corsapi.30zw.com',
       });
     }
   }, [config]);
@@ -4495,7 +4495,7 @@ const VideoSourceConfig = ({
                 className='w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100'
               />
               <p className='text-xs text-gray-500 dark:text-gray-400 mt-1'>
-                默认地址：https://corsapi.smone.workers.dev（支持自定义部署）
+                默认地址：https://corsapi.30zw.com（支持自定义部署）
               </p>
             </div>
 
